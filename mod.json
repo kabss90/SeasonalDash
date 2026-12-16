@@ -1,0 +1,21 @@
+{
+  "geode": "6.1.0",
+  "gd": {
+    "win": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
+  "id": "gl1tchgreenzgd.season",
+  "name": "SeasonalDash",
+  "version": "1.0",
+  "developer": "gl1tchgreenzGD",
+  "description": "A seasonal modification to Geometry Dash",
+  "dependencies": {
+    "geode.node-ids": ">=v1.23.3"
+  },
+  "issues": {
+    "info": "If you have any issues with this mod, you can message me on Discord [gl1tchgreenzGD] or you can open the Issues tab in the GitHub repository.",
+    "url": "https://github.com/kabss90/SeasonalGD/issues"
+  }
+}
